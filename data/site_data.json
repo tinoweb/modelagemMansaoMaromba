@@ -1,0 +1,929 @@
+{
+  "site_info": {
+    "name": "Bebida Mansão Maromba",
+    "url": "https://bebidamansaomaromba.com",
+    "extracted_at": "2026-01-12 15:54:54"
+  },
+  "homepage": {
+    "banners": [
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      },
+      {
+        "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+        "local": null,
+        "alt": ""
+      }
+    ],
+    "featured_products": [],
+    "sections": [],
+    "logo": {
+      "url": "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp?v=1768013356",
+      "local": "logo.png"
+    },
+    "contact": {
+      "email": "// IE11 does not have support for CSS variables, so we have to polyfill them\n  if (!(((window || {}).CSS || {}).supports && window.CSS.supports('(--a: 0)'))) {\n    const script = document.createElement('script');\n    script.type = 'text/javascript';\n    script.src = 'https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2';\n    script.onload = function() {\n      cssVars({});\n    };\n\n    document.getElementsByTagName('head')[0].appendChild(script);\n  }"
+    },
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://web.facebook.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://web.facebook.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/"
+      }
+    ]
+  },
+  "collections": [
+    {
+      "name": "Produtos",
+      "url": "https://bebidamansaomaromba.com/collections/all",
+      "slug": "all"
+    },
+    {
+      "name": "Linha Premium",
+      "url": "https://bebidamansaomaromba.com/collections/linha-premium",
+      "slug": "linha-premium"
+    },
+    {
+      "name": "Alcoólicos + Combo",
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades",
+      "slug": "alcoolicos-combo-6-unidades"
+    },
+    {
+      "name": "Gin Saborizados",
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados",
+      "slug": "gin-saborizados"
+    },
+    {
+      "name": "Alcoólicos - Unidade",
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-unidade",
+      "slug": "alcoolicos-unidade"
+    },
+    {
+      "name": "Não Alcoólicos - Combo 6 unidades",
+      "url": "https://bebidamansaomaromba.com/collections/nao-alcoolicos-combo-6-unidades",
+      "slug": "nao-alcoolicos-combo-6-unidades"
+    },
+    {
+      "name": "Não Alcoólicos - Unidade",
+      "url": "https://bebidamansaomaromba.com/collections/nao-alcoolicos-unidade",
+      "slug": "nao-alcoolicos-unidade"
+    }
+  ],
+  "products": [
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-combo-melancia-1l-6-unidades",
+      "slug": "gin-combo-melancia-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0056-2aa5040058fbde1f4a17367909276814-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-combo-melancia-1l-6-unidades_1.jpg",
+        "gin-combo-melancia-1l-6-unidades_2.jpg"
+      ],
+      "title": "Gin + Combo Melancia 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoGin + Combo Melancia Mansão Maromba 1LSinta o frescor surpreendente do Gin + Combo Melancia Mansão Maromba — uma bebida pronta que leva a clássica leveza do gin combinada com o sabor doce e suculento da melancia, além de um toque energético que dá aquele gás ideal para qualquer momento.A melancia traz um equilíbrio perfeito entre o refrescante e o tropical, suavizando o gin de forma natural e deixando cada gole leve, frutado, doce e envolvente. Uma explosão de sabor que conquista do primeiro ao último gole — sem exagero.É a escolha certa para quem busca algo diferente, vibrante e delicioso, pronto para beber. Basta colocar gelo e aproveitar um sabor que surpreende, agrada e anima.Ideal para festas, encontros descontraídos ou até para dar aquele upgrade no seu momento de relax.Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p class=\"\" data-end=\"200\" data-start=\"158\"><strong data-end=\"200\" data-start=\"158\">Gin + Combo Melancia Mansão Maromba 1L</strong></p>\n<p class=\"\" data-end=\"451\" data-start=\"202\">Sinta o frescor surpreendente do Gin + Combo Melancia Mansão Maromba — uma bebida pronta que leva a clássica leveza do gin combinada com o sabor doce e suculento da melancia, além de um toque energético que dá aquele gás ideal para qualquer momento.</p>\n<p class=\"\" data-end=\"686\" data-start=\"453\">A melancia traz um equilíbrio perfeito entre o refrescante e o tropical, suavizando o gin de forma natural e deixando cada gole leve, frutado, doce e envolvente. Uma explosão de sabor que conquista do primeiro ao último gole — sem exagero.</p>\n<p class=\"\" data-end=\"851\" data-start=\"688\">É a escolha certa para quem busca algo diferente, vibrante e delicioso, pronto para beber. Basta colocar gelo e aproveitar um sabor que surpreende, agrada e anima.</p>\n<p class=\"\" data-end=\"951\" data-start=\"853\">Ideal para festas, encontros descontraídos ou até para dar aquele upgrade no seu momento de relax.</p>\n<p> </p>\n<p class=\"\" data-end=\"974\" data-start=\"953\"><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-combo-tigrinho-tropical-1l-6-unidades",
+      "slug": "gin-combo-tigrinho-tropical-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/IMG_0038_1024x.webp"
+      ],
+      "images_local": [
+        "gin-combo-tigrinho-tropical-1l-6-unidades_1.jpg",
+        "gin-combo-tigrinho-tropical-1l-6-unidades_2.jpg"
+      ],
+      "title": "Gin + Combo Tigrinho Tropical 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoGin + Combo Tigrinho Tropical 1LRefresque seus sentidos com o Gin + Combo Tropical, uma bebida alcoólica pronta para beber que combina a leveza e sofisticação do gin com um mix irresistível de frutas tropicais. Uma explosão de frescor e sabor que conquista desde o primeiro gole.Perfeita para quem valoriza praticidade e uma experiência marcante, essa bebida já vem pronta: é só adicionar gelo e aproveitar. Ideal para festas, encontros ao ar livre ou aquele momento relax no fim do dia.Sinta o equilíbrio perfeito entre o clássico gin e o toque vibrante das frutas tropicais. Uma combinação leve, refrescante e surpreendente para todos os momentos.Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Gin + Combo Tigrinho Tropical 1L</strong></p>\n<p>Refresque seus sentidos com o Gin + Combo Tropical, uma bebida alcoólica pronta para beber que combina a leveza e sofisticação do gin com um mix irresistível de frutas tropicais. Uma explosão de frescor e sabor que conquista desde o primeiro gole.</p>\n<p>Perfeita para quem valoriza praticidade e uma experiência marcante, essa bebida já vem pronta: é só adicionar gelo e aproveitar. Ideal para festas, encontros ao ar livre ou aquele momento relax no fim do dia.</p>\n<p>Sinta o equilíbrio perfeito entre o clássico gin e o toque vibrante das frutas tropicais. Uma combinação leve, refrescante e surpreendente para todos os momentos.</p>\n<p><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-blueberry-750ml-6-unidades",
+      "slug": "gin-blueberry-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-blueberry-750ml-40183748cf5c7ef6d217654865759898-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-blueberry-750ml-6-unidades_1.jpg",
+        "gin-blueberry-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Blueberry 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Blueberry Mansão Maromba 750mLCom sabor marcante e um perfume doce e levemente ácido, o Gin Blueberry é ideal para quem curte drinks mais frutados. Perfeito para misturar com tônica, ginger ale ou limonada, criando combinações equilibradas e refrescantes.Uma ótima pedida para encontros, churrascos e comemorações em casa. Um gin que traz charme e sabor sem ser intenso demais.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Blueberry Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Com sabor marcante e um perfume doce e levemente ácido, o Gin Blueberry é ideal para quem curte drinks mais frutados. Perfeito para misturar com tônica, ginger ale ou limonada, criando combinações equilibradas e refrescantes.</p>\n<p data-end=\"539\" data-start=\"245\">Uma ótima pedida para encontros, churrascos e comemorações em casa. Um gin que traz charme e sabor sem ser intenso demais.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-frutas-vermelhas-750ml-6-unidades",
+      "slug": "gin-frutas-vermelhas-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-frutas-vermelhas-750ml-af35558b4451ae0ac417654865633559-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-frutas-vermelhas-750ml-6-unidades_1.jpg",
+        "gin-frutas-vermelhas-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Frutas Vermelhas 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Frutas Vermelhas Mansão Maromba 750mLO blend de frutas vermelhas traz um sabor envolvente e aroma marcante, perfeito para quem ama drinks adocicados e refrescantes. Vai muito bem com tônica, soda ou até espumante para criar um coquetel leve e delicado.Ideal para aniversários, jantares românticos ou aquele momento em que você quer brindar com estilo.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Frutas Vermelhas Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">O blend de frutas vermelhas traz um sabor envolvente e aroma marcante, perfeito para quem ama drinks adocicados e refrescantes. Vai muito bem com tônica, soda ou até espumante para criar um coquetel leve e delicado.</p>\n<p data-end=\"539\" data-start=\"245\">Ideal para aniversários, jantares românticos ou aquele momento em que você quer brindar com estilo.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-go-bells-1l-6-unidades",
+      "slug": "gin-go-bells-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/3ds-d6b0cce6f6a5143a0317658982664001-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-go-bells-1l-6-unidades_1.jpg",
+        "gin-go-bells-1l-6-unidades_2.jpg"
+      ],
+      "title": "Gin Go Bells 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoGin Go Bells – Gin Aromatizado Sabor Panetone 1LO gin que ninguém esperava, mas todo mundo quer provar 😮🔥O Gi Go Bells chega com uma combinação ousada: a base clássica do gin unida ao sabor aromático e adocicado do panetone, criando uma experiência diferente, divertida e surpreendente a cada gole.As notas do panetone trazem aquele toque envolvente de frutas e especiarias, deixando o gin mais leve, aromático e fácil de beber — perfeito pra quem curte inovar sem perder o sabor. É aquele drink que gera comentário, replay e “me dá um gole aí”.E não somos só nós que estamos falando… O influenciador Igorfina já provou, aprovou. Agora falta só você experimentar e entender o hype 👀🔥Pronto para beber, é só colocar gelo e aproveitar. Ideal para festas, resenhas com amigos ou qualquer momento que pede algo fora do comum.Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"171\" data-start=\"120\"><strong data-end=\"171\" data-start=\"120\">Gin Go Bells – Gin Aromatizado Sabor Panetone 1L</strong></p>\n<p data-end=\"433\" data-start=\"173\">O gin que ninguém esperava, mas todo mundo quer provar 😮🔥</p>\n<p data-end=\"433\" data-start=\"173\">O Gi Go Bells chega com uma combinação ousada: a base clássica do gin unida ao sabor aromático e adocicado do panetone, criando uma experiência diferente, divertida e surpreendente a cada gole.</p>\n<p data-end=\"682\" data-start=\"435\">As notas do panetone trazem aquele toque envolvente de frutas e especiarias, deixando o gin mais leve, aromático e fácil de beber — perfeito pra quem curte inovar sem perder o sabor. É aquele drink que gera comentário, replay e “me dá um gole aí”.</p>\n<p data-end=\"826\" data-start=\"684\">E não somos só nós que estamos falando… O influenciador Igorfina já provou, aprovou. Agora falta só você experimentar e entender o hype 👀🔥</p>\n<p data-end=\"966\" data-start=\"828\">Pronto para beber, é só colocar gelo e aproveitar. Ideal para festas, resenhas com amigos ou qualquer momento que pede algo fora do comum.</p>\n<p> </p>\n<p data-end=\"1055\" data-start=\"968\"><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-laranja-com-maracuja-750ml-6-unidades",
+      "slug": "gin-laranja-com-maracuja-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-laranja-com-maracuja-750ml-7884a00eb7072dca5c17655475884124-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-laranja-com-maracuja-750ml-6-unidades_1.jpg",
+        "gin-laranja-com-maracuja-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Laranja com Maracujá 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Laranja com Maracujá Mansão Maromba 750mLO equilíbrio entre o cítrico da laranja e o toque ácido do maracujá cria um sabor vibrante e irresistível. Excelente para harmonizar com tônica, suco de laranja natural ou até um toque de pimenta rosa.Uma ótima escolha para festas animadas, feijoadas, churrascos e momentos em que você quer um drink cheio de sabor e personalidade.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Laranja com Maracujá Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">O equilíbrio entre o cítrico da laranja e o toque ácido do maracujá cria um sabor vibrante e irresistível. Excelente para harmonizar com tônica, suco de laranja natural ou até um toque de pimenta rosa.</p>\n<p data-end=\"2663\" data-start=\"2329\">Uma ótima escolha para festas animadas, feijoadas, churrascos e momentos em que você quer um drink cheio de sabor e personalidade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-limao-siciliano-cravo-e-canela-750ml-6-unidades",
+      "slug": "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/jet-ski-logo-marine-sport-260nw-2428035473_1024x.webp"
+      ],
+      "images_local": [
+        "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades_1.jpg",
+        "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Limão Siciliano Cravo e Canela 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Limão Siciliano Cravo e Canela Mansão Maromba 750mLUm sabor aromático, envolvente e surpreendente: o cítrico marcante do limão siciliano equilibrado pelo toque quente do cravo e da canela. Fica incrível com tônica, soda ou até água com gás bem gelada.Ideal para noites especiais, jantares, encontros e momentos em que você quer um drink mais aromático e cheio de personalidade.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Limão Siciliano Cravo e Canela Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Um sabor aromático, envolvente e surpreendente: o cítrico marcante do limão siciliano equilibrado pelo toque quente do cravo e da canela. Fica incrível com tônica, soda ou até água com gás bem gelada.</p>\n<p data-end=\"2663\" data-start=\"2329\">Ideal para noites especiais, jantares, encontros e momentos em que você quer um drink mais aromático e cheio de personalidade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-maca-verde-750ml-6-unidades",
+      "slug": "gin-maca-verde-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-maca-verde-750ml-72192f401764c7c02b17654864753456-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-maca-verde-750ml-6-unidades_1.jpg",
+        "gin-maca-verde-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Maça Verde 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Maça Verde Mansão Maromba 750mLCom aquele sabor fresco e levemente ácido da maçã verde, esse gin é ideal para quem gosta de drinks crocantes e super refrescantes. Combina com tônica, ginger ale ou limão espremido com gelo.Uma escolha excelente para baladas, celebrações ou para deixar o bar da sua casa ainda mais completo.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Maça Verde Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Com aquele sabor fresco e levemente ácido da maçã verde, esse gin é ideal para quem gosta de drinks crocantes e super refrescantes. Combina com tônica, ginger ale ou limão espremido com gelo.</p>\n<p data-end=\"2663\" data-start=\"2329\">Uma escolha excelente para baladas, celebrações ou para deixar o bar da sua casa ainda mais completo.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-mansao-maromba-750ml-6-unidades",
+      "slug": "gin-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-vidro-mansao-maromba-750ml-527da39e8b9870c72517654869168287-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-mansao-maromba-750ml-6-unidades_1.jpg",
+        "gin-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoGin Mansão Maromba 750mLPara quem valoriza liberdade na hora de criar drinks, o Gin Puro é a base ideal. Com 37% de teor alcoólico, entrega aquele sabor clássico e refrescante do gin, com notas marcantes de zimbro e um toque cítrico leve – perfeito para misturas ou até para os mais ousados que preferem puro com gelo.Ideal para festas, confraternizações, bares ou até mesmo para o seu bar em casa.Seja com tônica, frutas, especiarias ou no seu coquetel favorito, esse gin é a escolha certa para quem gosta de liberdade, criatividade e sabor de verdade.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Para quem valoriza liberdade na hora de criar drinks, o Gin Puro é a base ideal. Com 37% de teor alcoólico, entrega aquele sabor clássico e refrescante do gin, com notas marcantes de zimbro e um toque cítrico leve – perfeito para misturas ou até para os mais ousados que preferem puro com gelo.</p>\n<p data-end=\"718\" data-start=\"541\">Ideal para festas, confraternizações, bares ou até mesmo para o seu bar em casa.</p>\n<p data-end=\"875\" data-start=\"720\">Seja com tônica, frutas, especiarias ou no seu coquetel favorito, esse gin é a escolha certa para quem gosta de liberdade, criatividade e sabor de verdade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-melancia-750ml-6-unidades",
+      "slug": "gin-melancia-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-melancia-750ml-5f60523d6333a8cc2c17654865379280-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-melancia-750ml-6-unidades_1.jpg",
+        "gin-melancia-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Melancia 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Melancia Mansão Maromba 750mLRefrescante, docinho e com o sabor clássico da melancia, esse gin é perfeito para quem procura um drink leve e fácil de beber. Combina muito bem com tônica, limão, hortelã ou até um toque de soda.Ideal para dias quentes, rolês na piscina, pré-festas ou aquele happy hour descontraído entre amigos.Teor alcoólico: 13%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Melancia Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Refrescante, docinho e com o sabor clássico da melancia, esse gin é perfeito para quem procura um drink leve e fácil de beber. Combina muito bem com tônica, limão, hortelã ou até um toque de soda.</p>\n<p data-end=\"539\" data-start=\"245\">Ideal para dias quentes, rolês na piscina, pré-festas ou aquele happy hour descontraído entre amigos.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 13%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "13%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-morango-com-hibisco-750ml-6-unidades",
+      "slug": "gin-morango-com-hibisco-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-morango-com-hibisco-750ml-2008e7267da592f0d317655475591106-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-morango-com-hibisco-750ml-6-unidades_1.jpg",
+        "gin-morango-com-hibisco-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Morango com Hibisco 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Morango com Hibisco Mansão Maromba 750mLDelicado, aromático e com cor linda, esse gin saborizado traz o adocicado do morango combinado ao floral marcante do hibisco. Vai super bem com tônica, água com gás ou limonada para criar um drink elegante e leve.Perfeito para jantares, encontros especiais ou qualquer ocasião em que você queira algo sofisticado sem esforço.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Morango com Hibisco Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Delicado, aromático e com cor linda, esse gin saborizado traz o adocicado do morango combinado ao floral marcante do hibisco. Vai super bem com tônica, água com gás ou limonada para criar um drink elegante e leve.</p>\n<p data-end=\"2663\" data-start=\"2329\">Perfeito para jantares, encontros especiais ou qualquer ocasião em que você queira algo sofisticado sem esforço.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16</em><em>%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/gin-pitaya-750ml-6-unidades",
+      "slug": "gin-pitaya-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-pitaya-750ml-69c003c097fcfd460f17654865884283-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-pitaya-750ml-6-unidades_1.jpg",
+        "gin-pitaya-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Pitaya 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Pitaya Mansão Maromba 750mLPara quem gosta de drinks bonitos e cheios de personalidade, o Gin Pitaya é a escolha perfeita. Leve, aromático e com aquele toque exótico da pitaya, entrega um sabor suave e refrescante que combina muito bem com tônica, água com gás ou até sucos cítricos.Ótimo para festas ao ar livre, sunsets e momentos descontraídos com amigos. Só colocar bastante gelo e aproveitar um drink vibrante e cheio de cor.Teor alcoólico: 13%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Pitaya Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Para quem gosta de drinks bonitos e cheios de personalidade, o Gin Pitaya é a escolha perfeita. Leve, aromático e com aquele toque exótico da pitaya, entrega um sabor suave e refrescante que combina muito bem com tônica, água com gás ou até sucos cítricos.</p>\n<p data-end=\"539\" data-start=\"245\">Ótimo para festas ao ar livre, sunsets e momentos descontraídos com amigos. Só colocar bastante gelo e aproveitar um drink vibrante e cheio de cor.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 13%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "13%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/vodka-combo-1l-6-unidades",
+      "slug": "vodka-combo-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0057-9481b9342d5d4a5dac17367908987407-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "vodka-combo-1l-6-unidades_1.jpg",
+        "vodka-combo-1l-6-unidades_2.jpg"
+      ],
+      "title": "Vodka + Combo 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoVodka + Combo Mansão Maromba 1LSe você está em busca de uma bebida que seja mais do que apenas uma mistura, a Vodka + Combo Mansão Maromba é a escolha perfeita. Imagine a suavidade da vodka, equilibrada pelo toque revigorante sabor energético, já pronta para ser apreciada. Tudo isso em uma só garrafa, sem precisar de preparo, basta adicionar gelo e você estará pronto para curtir.Essa combinação não só facilita sua vida como também eleva a sua experiência, trazendo praticidade e sabor para qualquer ocasião. Seja em uma festa agitada, num encontro com amigos ou até mesmo para relaxar no final de um dia corrido, essa bebida traz o equilíbrio certo entre diversão e relaxamento.Destaque-se nos seus momentos especiais com uma bebida que foi pensada para quem sabe aproveitar o melhor da vida com praticidade e estilo. A Vodka + Combo Mansão Maromba oferece a dose perfeita de energia e sabor marcante para te acompanhar em qualquer ocasião.Teor alcoólico: 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Vodka + Combo Mansão Maromba 1L</strong></p>\n<p>Se você está em busca de uma bebida que seja mais do que apenas uma mistura, a Vodka + Combo Mansão Maromba é a escolha perfeita. Imagine a suavidade da vodka, equilibrada pelo toque revigorante sabor energético, já pronta para ser apreciada. Tudo isso em uma só garrafa, sem precisar de preparo, basta adicionar gelo e você estará pronto para curtir.</p>\n<p>Essa combinação não só facilita sua vida como também eleva a sua experiência, trazendo praticidade e sabor para qualquer ocasião. Seja em uma festa agitada, num encontro com amigos ou até mesmo para relaxar no final de um dia corrido, essa bebida traz o equilíbrio certo entre diversão e relaxamento.</p>\n<p>Destaque-se nos seus momentos especiais com uma bebida que foi pensada para quem sabe aproveitar o melhor da vida com praticidade e estilo. A Vodka + Combo Mansão Maromba oferece a dose perfeita de energia e sabor marcante para te acompanhar em qualquer ocasião.</p>\n<p><em>Teor alcoólico: 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/vodka-mansao-maromba-750ml-6-unidades",
+      "slug": "vodka-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/vodka-vidro-mansao-maromba-750ml-ead4adbbbc514538f217654868964111-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "vodka-mansao-maromba-750ml-6-unidades_1.jpg",
+        "vodka-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Vodka Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoVodka Mansão Maromba 750mLSimples, versátil e potente: a Vodka Pura 750mL é para quem gosta de praticidade e sabor direto ao ponto. Com 37% de teor alcoólico, ela entrega um perfil neutro e equilibrado, perfeito para criar os mais variados drinks — ou ser consumida pura, bem gelada.Ideal para festas, eventos, revenda ou até para manter o estoque do seu bar sempre pronto.Seja para caipirinhas, drinks clássicos, shots ou novas combinações, essa vodka é o ponto de partida para qualquer ocasião.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"173\" data-start=\"142\"><strong data-end=\"173\" data-start=\"142\">Vodka Mansão Maromba 750mL</strong></p>\n<p data-end=\"429\" data-start=\"175\">Simples, versátil e potente: a Vodka Pura 750mL é para quem gosta de praticidade e sabor direto ao ponto. Com 37% de teor alcoólico, ela entrega um perfil neutro e equilibrado, perfeito para criar os mais variados drinks — ou ser consumida pura, bem gelada.</p>\n<p data-end=\"429\" data-start=\"175\">Ideal para festas, eventos, revenda ou até para manter o estoque do seu bar sempre pronto.</p>\n<p data-end=\"752\" data-start=\"629\">Seja para caipirinhas, drinks clássicos, shots ou novas combinações, essa vodka é o ponto de partida para qualquer ocasião.</p>\n<p> </p>\n<p data-end=\"777\" data-start=\"754\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/whisky-combo-1l-6-unidades",
+      "slug": "whisky-combo-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0055-b81be437b87f0596c317367908684473-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-1l-6-unidades_1.jpg",
+        "whisky-combo-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Mansão Maromba 1LDescubra a experiência única do Whisky + Combo Mansão Maromba, uma bebida alcoólica já preparada que combina o sabor clássico do whisky com um toque sabor energético refrescante. Pronta para ser degustada, basta abrir, adicionar gelo e aproveitar.Ideal para quem busca praticidade e um sabor marcante em momentos especiais, sem precisar se preocupar em preparar a mistura. Perfeita para festas, encontros com amigos ou relaxar no final do dia.Eleve sua experiência e aproveite a combinação perfeita de whisky e energia em um só gole!Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Whisky + Combo Mansão Maromba 1L</strong></p>\n<p>Descubra a experiência única do Whisky + Combo Mansão Maromba, uma bebida alcoólica já preparada que combina o sabor clássico do whisky com um toque sabor energético refrescante. Pronta para ser degustada, basta abrir, adicionar gelo e aproveitar.</p>\n<p>Ideal para quem busca praticidade e um sabor marcante em momentos especiais, sem precisar se preocupar em preparar a mistura. Perfeita para festas, encontros com amigos ou relaxar no final do dia.</p>\n<p>Eleve sua experiência e aproveite a combinação perfeita de whisky e energia em um só gole!</p>\n<p><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/whisky-combo-double-darkness-1l-6-unidades",
+      "slug": "whisky-combo-double-darkness-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-combo-double-darkness-50c0b27f9d998c5fad17545763653107-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-double-darkness-1l-6-unidades_1.jpg",
+        "whisky-combo-double-darkness-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Double Darkness 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Double Darkness Mansão Maromba 1LSinta a potência do novo Whisky + Combo Double Darkness Mansão Maromba, uma versão ainda mais intensa da bebida que você já conhece. Com um sabor mais encorpado e um teor alcoólico um pouco mais elevado, essa mistura pronta combina o caráter marcante do whisky com a energia vibrante do sabor energético – agora em uma experiência mais robusta.Perfeita para quem gosta de bebidas com presença, é ideal para festas agitadas, baladas ou momentos em que você quer algo com mais personalidade. É só abrir, colocar gelo e curtir o sabor forte e energizante que vai elevar seu rolê a outro nível.Mais força, mais intensidade, mais Mansão Maromba.Teor alcoólico 10%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"187\" data-start=\"145\"><strong data-end=\"187\" data-start=\"145\">Whisky + Combo Double Darkness Mansão Maromba 1L</strong></p>\n<p data-end=\"511\" data-start=\"189\">Sinta a potência do novo Whisky + Combo Double Darkness Mansão Maromba, uma versão ainda mais intensa da bebida que você já conhece. Com um sabor mais encorpado e um teor alcoólico um pouco mais elevado, essa mistura pronta combina o caráter marcante do whisky com a energia vibrante do sabor energético – agora em uma experiência mais robusta.</p>\n<p data-end=\"773\" data-start=\"513\">Perfeita para quem gosta de bebidas com presença, é ideal para festas agitadas, baladas ou momentos em que você quer algo com mais personalidade. É só abrir, colocar gelo e curtir o sabor forte e energizante que vai elevar seu rolê a outro nível.</p>\n<p data-end=\"825\" data-start=\"775\">Mais força, mais intensidade, mais Mansão Maromba.</p>\n<p> </p>\n<p data-end=\"849\" data-start=\"827\"><em>Teor alcoólico 10%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "10%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/whisky-combo-job-1l-6-unidades",
+      "slug": "whisky-combo-job-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-combo-job-1l-b479a979fd3eb2d80b17654683945967-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-job-1l-6-unidades_1.jpg",
+        "whisky-combo-job-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Job 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "SAC (Serviço de Atendimento ao Consumidor)E-mail: bebidas@mansaomaromba.com.br",
+      "description_html": "<div class=\"rte\">\n<p><strong>SAC (Serviço de Atendimento ao Consumidor)</strong></p><p><strong>E-mail: bebidas@mansaomaromba.com.br<br/></strong></p>\n</div>",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/whisky-combo-maca-verde-1l-6-unidades",
+      "slug": "whisky-combo-maca-verde-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/mansao-maromba-site-a54399d79c33c1893f17296175357834-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-maca-verde-1l-6-unidades_1.jpg",
+        "whisky-combo-maca-verde-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Maçã Verde 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Maçã Verde Mansão Maromba 1LPrepare-se para uma explosão de sabor que foge do óbvio. O Whisky + Combo Maçã Verde Mansão Maromba traz uma combinação surpreendente: o caráter intenso do whisky encontra o frescor ácido da maçã verde, resultando em uma bebida ousada, refrescante e viciante.Aqui, o amadeirado clássico do whisky ganha uma nova dimensão com o toque frutado e vibrante da maçã verde — um equilíbrio perfeito entre força e leveza, ideal para quem curte sabores marcantes com um toque inesperado. É whisky, sim. Mas com uma pegada verde que faz toda a diferença.Pronto para beber, basta adicionar gelo e deixar o sabor fazer o resto. Ideal para quem não quer só beber, mas viver uma experiência. Seja na balada, no esquenta ou no chill pós-treino — esse combo não passa despercebido.Teor alcoólico: 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p class=\"\" data-end=\"237\" data-start=\"190\"><strong data-end=\"237\" data-start=\"190\">Whisky + Combo Maçã Verde Mansão Maromba 1L</strong></p>\n<p class=\"\" data-end=\"498\" data-start=\"239\">Prepare-se para uma explosão de sabor que foge do óbvio. O Whisky + Combo Maçã Verde Mansão Maromba traz uma combinação surpreendente: o caráter intenso do whisky encontra o frescor ácido da maçã verde, resultando em uma bebida ousada, refrescante e viciante.</p>\n<p class=\"\" data-end=\"784\" data-start=\"500\">Aqui, o amadeirado clássico do whisky ganha uma nova dimensão com o toque frutado e vibrante da maçã verde — um equilíbrio perfeito entre força e leveza, ideal para quem curte sabores marcantes com um toque inesperado. É whisky, sim. Mas com uma pegada verde que faz toda a diferença.</p>\n<p class=\"\" data-end=\"1007\" data-start=\"786\">Pronto para beber, basta adicionar gelo e deixar o sabor fazer o resto. Ideal para quem não quer só beber, mas viver uma experiência. Seja na balada, no esquenta ou no chill pós-treino — esse combo não passa despercebido.</p>\n<p class=\"\" data-end=\"1031\" data-start=\"1009\"><em>Teor alcoólico: 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/all/products/whisky-mansao-maromba-750ml-6-unidades",
+      "slug": "whisky-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-vidro-mansao-maromba-750ml-4e0a69c812a508e50117655554249288-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-mansao-maromba-750ml-6-unidades_1.jpg",
+        "whisky-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Whisky Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoWhisky Mansão Maromba 750mLSinta a autenticidade do sabor com o Whisky Puro 750mL, uma bebida alcoólica encorpada e intensa, ideal para quem aprecia o verdadeiro caráter do whisky. Com 37% de teor alcoólico, oferece uma experiência marcante, seja puro, com gelo ou como base para drinks e coquetéis.Envasado em garrafa de vidro resistente e prática, é a escolha perfeita para quem busca qualidade e conveniência, sem abrir mão do sabor. Ideal para consumo em festas, eventos ou até mesmo para revenda.Versátil, acessível e com o sabor clássico do whisky que você conhece e confia. Abra, sirva e aproveite do seu jeito.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"154\" data-start=\"122\"><strong data-end=\"154\" data-start=\"122\">Whisky Mansão Maromba 750mL</strong></p>\n<p data-end=\"425\" data-start=\"156\">Sinta a autenticidade do sabor com o Whisky Puro 750mL, uma bebida alcoólica encorpada e intensa, ideal para quem aprecia o verdadeiro caráter do whisky. Com 37% de teor alcoólico, oferece uma experiência marcante, seja puro, com gelo ou como base para drinks e coquetéis.</p>\n<p data-end=\"624\" data-start=\"427\">Envasado em garrafa de vidro resistente e prática, é a escolha perfeita para quem busca qualidade e conveniência, sem abrir mão do sabor. Ideal para consumo em festas, eventos ou até mesmo para revenda.</p>\n<p data-end=\"743\" data-start=\"626\">Versátil, acessível e com o sabor clássico do whisky que você conhece e confia. Abra, sirva e aproveite do seu jeito.</p>\n<p data-end=\"768\" data-start=\"745\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "all",
+      "collection_name": "Produtos"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/linha-premium/products/gin-mansao-maromba-750ml-6-unidades",
+      "slug": "gin-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-vidro-mansao-maromba-750ml-527da39e8b9870c72517654869168287-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-mansao-maromba-750ml-6-unidades_1.jpg",
+        "gin-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoGin Mansão Maromba 750mLPara quem valoriza liberdade na hora de criar drinks, o Gin Puro é a base ideal. Com 37% de teor alcoólico, entrega aquele sabor clássico e refrescante do gin, com notas marcantes de zimbro e um toque cítrico leve – perfeito para misturas ou até para os mais ousados que preferem puro com gelo.Ideal para festas, confraternizações, bares ou até mesmo para o seu bar em casa.Seja com tônica, frutas, especiarias ou no seu coquetel favorito, esse gin é a escolha certa para quem gosta de liberdade, criatividade e sabor de verdade.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Para quem valoriza liberdade na hora de criar drinks, o Gin Puro é a base ideal. Com 37% de teor alcoólico, entrega aquele sabor clássico e refrescante do gin, com notas marcantes de zimbro e um toque cítrico leve – perfeito para misturas ou até para os mais ousados que preferem puro com gelo.</p>\n<p data-end=\"718\" data-start=\"541\">Ideal para festas, confraternizações, bares ou até mesmo para o seu bar em casa.</p>\n<p data-end=\"875\" data-start=\"720\">Seja com tônica, frutas, especiarias ou no seu coquetel favorito, esse gin é a escolha certa para quem gosta de liberdade, criatividade e sabor de verdade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "linha-premium",
+      "collection_name": "Linha Premium"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/linha-premium/products/whisky-mansao-maromba-750ml-6-unidades",
+      "slug": "whisky-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-vidro-mansao-maromba-750ml-4e0a69c812a508e50117655554249288-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-mansao-maromba-750ml-6-unidades_1.jpg",
+        "whisky-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Whisky Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoWhisky Mansão Maromba 750mLSinta a autenticidade do sabor com o Whisky Puro 750mL, uma bebida alcoólica encorpada e intensa, ideal para quem aprecia o verdadeiro caráter do whisky. Com 37% de teor alcoólico, oferece uma experiência marcante, seja puro, com gelo ou como base para drinks e coquetéis.Envasado em garrafa de vidro resistente e prática, é a escolha perfeita para quem busca qualidade e conveniência, sem abrir mão do sabor. Ideal para consumo em festas, eventos ou até mesmo para revenda.Versátil, acessível e com o sabor clássico do whisky que você conhece e confia. Abra, sirva e aproveite do seu jeito.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"154\" data-start=\"122\"><strong data-end=\"154\" data-start=\"122\">Whisky Mansão Maromba 750mL</strong></p>\n<p data-end=\"425\" data-start=\"156\">Sinta a autenticidade do sabor com o Whisky Puro 750mL, uma bebida alcoólica encorpada e intensa, ideal para quem aprecia o verdadeiro caráter do whisky. Com 37% de teor alcoólico, oferece uma experiência marcante, seja puro, com gelo ou como base para drinks e coquetéis.</p>\n<p data-end=\"624\" data-start=\"427\">Envasado em garrafa de vidro resistente e prática, é a escolha perfeita para quem busca qualidade e conveniência, sem abrir mão do sabor. Ideal para consumo em festas, eventos ou até mesmo para revenda.</p>\n<p data-end=\"743\" data-start=\"626\">Versátil, acessível e com o sabor clássico do whisky que você conhece e confia. Abra, sirva e aproveite do seu jeito.</p>\n<p data-end=\"768\" data-start=\"745\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "linha-premium",
+      "collection_name": "Linha Premium"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/linha-premium/products/vodka-mansao-maromba-750ml-6-unidades",
+      "slug": "vodka-mansao-maromba-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/vodka-vidro-mansao-maromba-750ml-ead4adbbbc514538f217654868964111-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "vodka-mansao-maromba-750ml-6-unidades_1.jpg",
+        "vodka-mansao-maromba-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Vodka Mansão Maromba 750mL (6 unidades)",
+      "price": "R$ 149,99",
+      "price_value": 149.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 149,99 sem juros2xde R$ 74,99  sem juros3xde R$ 52,984xde R$ 40,595xde R$ 32,906xde R$ 27,767xde R$ 24,058xde R$ 21,359xde R$ 19,2410xde R$ 17,4911xde R$ 16,1212xde R$ 14,97no pix10% de descontoPague com pix e economize R$ 14,99",
+      "description": "DescriçãoVodka Mansão Maromba 750mLSimples, versátil e potente: a Vodka Pura 750mL é para quem gosta de praticidade e sabor direto ao ponto. Com 37% de teor alcoólico, ela entrega um perfil neutro e equilibrado, perfeito para criar os mais variados drinks — ou ser consumida pura, bem gelada.Ideal para festas, eventos, revenda ou até para manter o estoque do seu bar sempre pronto.Seja para caipirinhas, drinks clássicos, shots ou novas combinações, essa vodka é o ponto de partida para qualquer ocasião.Teor alcoólico: 37%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"173\" data-start=\"142\"><strong data-end=\"173\" data-start=\"142\">Vodka Mansão Maromba 750mL</strong></p>\n<p data-end=\"429\" data-start=\"175\">Simples, versátil e potente: a Vodka Pura 750mL é para quem gosta de praticidade e sabor direto ao ponto. Com 37% de teor alcoólico, ela entrega um perfil neutro e equilibrado, perfeito para criar os mais variados drinks — ou ser consumida pura, bem gelada.</p>\n<p data-end=\"429\" data-start=\"175\">Ideal para festas, eventos, revenda ou até para manter o estoque do seu bar sempre pronto.</p>\n<p data-end=\"752\" data-start=\"629\">Seja para caipirinhas, drinks clássicos, shots ou novas combinações, essa vodka é o ponto de partida para qualquer ocasião.</p>\n<p> </p>\n<p data-end=\"777\" data-start=\"754\"><em>Teor alcoólico: 37%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": ",",
+      "related_products": [],
+      "collection": "linha-premium",
+      "collection_name": "Linha Premium"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/whisky-combo-double-darkness-1l-6-unidades",
+      "slug": "whisky-combo-double-darkness-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-combo-double-darkness-50c0b27f9d998c5fad17545763653107-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-double-darkness-1l-6-unidades_1.jpg",
+        "whisky-combo-double-darkness-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Double Darkness 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Double Darkness Mansão Maromba 1LSinta a potência do novo Whisky + Combo Double Darkness Mansão Maromba, uma versão ainda mais intensa da bebida que você já conhece. Com um sabor mais encorpado e um teor alcoólico um pouco mais elevado, essa mistura pronta combina o caráter marcante do whisky com a energia vibrante do sabor energético – agora em uma experiência mais robusta.Perfeita para quem gosta de bebidas com presença, é ideal para festas agitadas, baladas ou momentos em que você quer algo com mais personalidade. É só abrir, colocar gelo e curtir o sabor forte e energizante que vai elevar seu rolê a outro nível.Mais força, mais intensidade, mais Mansão Maromba.Teor alcoólico 10%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"187\" data-start=\"145\"><strong data-end=\"187\" data-start=\"145\">Whisky + Combo Double Darkness Mansão Maromba 1L</strong></p>\n<p data-end=\"511\" data-start=\"189\">Sinta a potência do novo Whisky + Combo Double Darkness Mansão Maromba, uma versão ainda mais intensa da bebida que você já conhece. Com um sabor mais encorpado e um teor alcoólico um pouco mais elevado, essa mistura pronta combina o caráter marcante do whisky com a energia vibrante do sabor energético – agora em uma experiência mais robusta.</p>\n<p data-end=\"773\" data-start=\"513\">Perfeita para quem gosta de bebidas com presença, é ideal para festas agitadas, baladas ou momentos em que você quer algo com mais personalidade. É só abrir, colocar gelo e curtir o sabor forte e energizante que vai elevar seu rolê a outro nível.</p>\n<p data-end=\"825\" data-start=\"775\">Mais força, mais intensidade, mais Mansão Maromba.</p>\n<p> </p>\n<p data-end=\"849\" data-start=\"827\"><em>Teor alcoólico 10%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "10%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/whisky-combo-maca-verde-1l-6-unidades",
+      "slug": "whisky-combo-maca-verde-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/mansao-maromba-site-a54399d79c33c1893f17296175357834-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-maca-verde-1l-6-unidades_1.jpg",
+        "whisky-combo-maca-verde-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Maçã Verde 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Maçã Verde Mansão Maromba 1LPrepare-se para uma explosão de sabor que foge do óbvio. O Whisky + Combo Maçã Verde Mansão Maromba traz uma combinação surpreendente: o caráter intenso do whisky encontra o frescor ácido da maçã verde, resultando em uma bebida ousada, refrescante e viciante.Aqui, o amadeirado clássico do whisky ganha uma nova dimensão com o toque frutado e vibrante da maçã verde — um equilíbrio perfeito entre força e leveza, ideal para quem curte sabores marcantes com um toque inesperado. É whisky, sim. Mas com uma pegada verde que faz toda a diferença.Pronto para beber, basta adicionar gelo e deixar o sabor fazer o resto. Ideal para quem não quer só beber, mas viver uma experiência. Seja na balada, no esquenta ou no chill pós-treino — esse combo não passa despercebido.Teor alcoólico: 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p class=\"\" data-end=\"237\" data-start=\"190\"><strong data-end=\"237\" data-start=\"190\">Whisky + Combo Maçã Verde Mansão Maromba 1L</strong></p>\n<p class=\"\" data-end=\"498\" data-start=\"239\">Prepare-se para uma explosão de sabor que foge do óbvio. O Whisky + Combo Maçã Verde Mansão Maromba traz uma combinação surpreendente: o caráter intenso do whisky encontra o frescor ácido da maçã verde, resultando em uma bebida ousada, refrescante e viciante.</p>\n<p class=\"\" data-end=\"784\" data-start=\"500\">Aqui, o amadeirado clássico do whisky ganha uma nova dimensão com o toque frutado e vibrante da maçã verde — um equilíbrio perfeito entre força e leveza, ideal para quem curte sabores marcantes com um toque inesperado. É whisky, sim. Mas com uma pegada verde que faz toda a diferença.</p>\n<p class=\"\" data-end=\"1007\" data-start=\"786\">Pronto para beber, basta adicionar gelo e deixar o sabor fazer o resto. Ideal para quem não quer só beber, mas viver uma experiência. Seja na balada, no esquenta ou no chill pós-treino — esse combo não passa despercebido.</p>\n<p class=\"\" data-end=\"1031\" data-start=\"1009\"><em>Teor alcoólico: 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/whisky-combo-1l-6-unidades",
+      "slug": "whisky-combo-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0055-b81be437b87f0596c317367908684473-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-1l-6-unidades_1.jpg",
+        "whisky-combo-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoWhisky + Combo Mansão Maromba 1LDescubra a experiência única do Whisky + Combo Mansão Maromba, uma bebida alcoólica já preparada que combina o sabor clássico do whisky com um toque sabor energético refrescante. Pronta para ser degustada, basta abrir, adicionar gelo e aproveitar.Ideal para quem busca praticidade e um sabor marcante em momentos especiais, sem precisar se preocupar em preparar a mistura. Perfeita para festas, encontros com amigos ou relaxar no final do dia.Eleve sua experiência e aproveite a combinação perfeita de whisky e energia em um só gole!Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Whisky + Combo Mansão Maromba 1L</strong></p>\n<p>Descubra a experiência única do Whisky + Combo Mansão Maromba, uma bebida alcoólica já preparada que combina o sabor clássico do whisky com um toque sabor energético refrescante. Pronta para ser degustada, basta abrir, adicionar gelo e aproveitar.</p>\n<p>Ideal para quem busca praticidade e um sabor marcante em momentos especiais, sem precisar se preocupar em preparar a mistura. Perfeita para festas, encontros com amigos ou relaxar no final do dia.</p>\n<p>Eleve sua experiência e aproveite a combinação perfeita de whisky e energia em um só gole!</p>\n<p><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/whisky-combo-job-1l-6-unidades",
+      "slug": "whisky-combo-job-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/whisky-combo-job-1l-b479a979fd3eb2d80b17654683945967-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "whisky-combo-job-1l-6-unidades_1.jpg",
+        "whisky-combo-job-1l-6-unidades_2.jpg"
+      ],
+      "title": "Whisky + Combo Job 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "SAC (Serviço de Atendimento ao Consumidor)E-mail: bebidas@mansaomaromba.com.br",
+      "description_html": "<div class=\"rte\">\n<p><strong>SAC (Serviço de Atendimento ao Consumidor)</strong></p><p><strong>E-mail: bebidas@mansaomaromba.com.br<br/></strong></p>\n</div>",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/vodka-combo-1l-6-unidades",
+      "slug": "vodka-combo-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0057-9481b9342d5d4a5dac17367908987407-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "vodka-combo-1l-6-unidades_1.jpg",
+        "vodka-combo-1l-6-unidades_2.jpg"
+      ],
+      "title": "Vodka + Combo 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoVodka + Combo Mansão Maromba 1LSe você está em busca de uma bebida que seja mais do que apenas uma mistura, a Vodka + Combo Mansão Maromba é a escolha perfeita. Imagine a suavidade da vodka, equilibrada pelo toque revigorante sabor energético, já pronta para ser apreciada. Tudo isso em uma só garrafa, sem precisar de preparo, basta adicionar gelo e você estará pronto para curtir.Essa combinação não só facilita sua vida como também eleva a sua experiência, trazendo praticidade e sabor para qualquer ocasião. Seja em uma festa agitada, num encontro com amigos ou até mesmo para relaxar no final de um dia corrido, essa bebida traz o equilíbrio certo entre diversão e relaxamento.Destaque-se nos seus momentos especiais com uma bebida que foi pensada para quem sabe aproveitar o melhor da vida com praticidade e estilo. A Vodka + Combo Mansão Maromba oferece a dose perfeita de energia e sabor marcante para te acompanhar em qualquer ocasião.Teor alcoólico: 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Vodka + Combo Mansão Maromba 1L</strong></p>\n<p>Se você está em busca de uma bebida que seja mais do que apenas uma mistura, a Vodka + Combo Mansão Maromba é a escolha perfeita. Imagine a suavidade da vodka, equilibrada pelo toque revigorante sabor energético, já pronta para ser apreciada. Tudo isso em uma só garrafa, sem precisar de preparo, basta adicionar gelo e você estará pronto para curtir.</p>\n<p>Essa combinação não só facilita sua vida como também eleva a sua experiência, trazendo praticidade e sabor para qualquer ocasião. Seja em uma festa agitada, num encontro com amigos ou até mesmo para relaxar no final de um dia corrido, essa bebida traz o equilíbrio certo entre diversão e relaxamento.</p>\n<p>Destaque-se nos seus momentos especiais com uma bebida que foi pensada para quem sabe aproveitar o melhor da vida com praticidade e estilo. A Vodka + Combo Mansão Maromba oferece a dose perfeita de energia e sabor marcante para te acompanhar em qualquer ocasião.</p>\n<p><em>Teor alcoólico: 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/gin-combo-tigrinho-tropical-1l-6-unidades",
+      "slug": "gin-combo-tigrinho-tropical-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/IMG_0038_1024x.webp"
+      ],
+      "images_local": [
+        "gin-combo-tigrinho-tropical-1l-6-unidades_1.jpg",
+        "gin-combo-tigrinho-tropical-1l-6-unidades_2.jpg"
+      ],
+      "title": "Gin + Combo Tigrinho Tropical 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoGin + Combo Tigrinho Tropical 1LRefresque seus sentidos com o Gin + Combo Tropical, uma bebida alcoólica pronta para beber que combina a leveza e sofisticação do gin com um mix irresistível de frutas tropicais. Uma explosão de frescor e sabor que conquista desde o primeiro gole.Perfeita para quem valoriza praticidade e uma experiência marcante, essa bebida já vem pronta: é só adicionar gelo e aproveitar. Ideal para festas, encontros ao ar livre ou aquele momento relax no fim do dia.Sinta o equilíbrio perfeito entre o clássico gin e o toque vibrante das frutas tropicais. Uma combinação leve, refrescante e surpreendente para todos os momentos.Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p><strong>Gin + Combo Tigrinho Tropical 1L</strong></p>\n<p>Refresque seus sentidos com o Gin + Combo Tropical, uma bebida alcoólica pronta para beber que combina a leveza e sofisticação do gin com um mix irresistível de frutas tropicais. Uma explosão de frescor e sabor que conquista desde o primeiro gole.</p>\n<p>Perfeita para quem valoriza praticidade e uma experiência marcante, essa bebida já vem pronta: é só adicionar gelo e aproveitar. Ideal para festas, encontros ao ar livre ou aquele momento relax no fim do dia.</p>\n<p>Sinta o equilíbrio perfeito entre o clássico gin e o toque vibrante das frutas tropicais. Uma combinação leve, refrescante e surpreendente para todos os momentos.</p>\n<p><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/alcoolicos-combo-6-unidades/products/gin-combo-melancia-1l-6-unidades",
+      "slug": "gin-combo-melancia-1l-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/img-20250113-wa0056-2aa5040058fbde1f4a17367909276814-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-combo-melancia-1l-6-unidades_1.jpg",
+        "gin-combo-melancia-1l-6-unidades_2.jpg"
+      ],
+      "title": "Gin + Combo Melancia 1L (6 unidades)",
+      "price": "R$ 54,90",
+      "price_value": 54.9,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 54,90 sem juros2xde R$ 27,45  sem juros3xde R$ 19,394xde R$ 14,865xde R$ 12,046xde R$ 10,167xde R$ 8,808xde R$ 7,819xde R$ 7,0410xde R$ 6,4011xde R$ 5,9012xde R$ 5,48no pix10% de descontoPague com pix e economize R$ 5,49",
+      "description": "DescriçãoGin + Combo Melancia Mansão Maromba 1LSinta o frescor surpreendente do Gin + Combo Melancia Mansão Maromba — uma bebida pronta que leva a clássica leveza do gin combinada com o sabor doce e suculento da melancia, além de um toque energético que dá aquele gás ideal para qualquer momento.A melancia traz um equilíbrio perfeito entre o refrescante e o tropical, suavizando o gin de forma natural e deixando cada gole leve, frutado, doce e envolvente. Uma explosão de sabor que conquista do primeiro ao último gole — sem exagero.É a escolha certa para quem busca algo diferente, vibrante e delicioso, pronto para beber. Basta colocar gelo e aproveitar um sabor que surpreende, agrada e anima.Ideal para festas, encontros descontraídos ou até para dar aquele upgrade no seu momento de relax.Teor alcoólico 8%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p class=\"\" data-end=\"200\" data-start=\"158\"><strong data-end=\"200\" data-start=\"158\">Gin + Combo Melancia Mansão Maromba 1L</strong></p>\n<p class=\"\" data-end=\"451\" data-start=\"202\">Sinta o frescor surpreendente do Gin + Combo Melancia Mansão Maromba — uma bebida pronta que leva a clássica leveza do gin combinada com o sabor doce e suculento da melancia, além de um toque energético que dá aquele gás ideal para qualquer momento.</p>\n<p class=\"\" data-end=\"686\" data-start=\"453\">A melancia traz um equilíbrio perfeito entre o refrescante e o tropical, suavizando o gin de forma natural e deixando cada gole leve, frutado, doce e envolvente. Uma explosão de sabor que conquista do primeiro ao último gole — sem exagero.</p>\n<p class=\"\" data-end=\"851\" data-start=\"688\">É a escolha certa para quem busca algo diferente, vibrante e delicioso, pronto para beber. Basta colocar gelo e aproveitar um sabor que surpreende, agrada e anima.</p>\n<p class=\"\" data-end=\"951\" data-start=\"853\">Ideal para festas, encontros descontraídos ou até para dar aquele upgrade no seu momento de relax.</p>\n<p> </p>\n<p class=\"\" data-end=\"974\" data-start=\"953\"><em>Teor alcoólico 8%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "8%",
+      "related_products": [],
+      "collection": "alcoolicos-combo-6-unidades",
+      "collection_name": "Alcoólicos + Combo"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-pitaya-750ml-6-unidades",
+      "slug": "gin-pitaya-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-pitaya-750ml-69c003c097fcfd460f17654865884283-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-pitaya-750ml-6-unidades_1.jpg",
+        "gin-pitaya-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Pitaya 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Pitaya Mansão Maromba 750mLPara quem gosta de drinks bonitos e cheios de personalidade, o Gin Pitaya é a escolha perfeita. Leve, aromático e com aquele toque exótico da pitaya, entrega um sabor suave e refrescante que combina muito bem com tônica, água com gás ou até sucos cítricos.Ótimo para festas ao ar livre, sunsets e momentos descontraídos com amigos. Só colocar bastante gelo e aproveitar um drink vibrante e cheio de cor.Teor alcoólico: 13%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Pitaya Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Para quem gosta de drinks bonitos e cheios de personalidade, o Gin Pitaya é a escolha perfeita. Leve, aromático e com aquele toque exótico da pitaya, entrega um sabor suave e refrescante que combina muito bem com tônica, água com gás ou até sucos cítricos.</p>\n<p data-end=\"539\" data-start=\"245\">Ótimo para festas ao ar livre, sunsets e momentos descontraídos com amigos. Só colocar bastante gelo e aproveitar um drink vibrante e cheio de cor.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 13%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "13%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-morango-com-hibisco-750ml-6-unidades",
+      "slug": "gin-morango-com-hibisco-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-morango-com-hibisco-750ml-2008e7267da592f0d317655475591106-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-morango-com-hibisco-750ml-6-unidades_1.jpg",
+        "gin-morango-com-hibisco-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Morango com Hibisco 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Morango com Hibisco Mansão Maromba 750mLDelicado, aromático e com cor linda, esse gin saborizado traz o adocicado do morango combinado ao floral marcante do hibisco. Vai super bem com tônica, água com gás ou limonada para criar um drink elegante e leve.Perfeito para jantares, encontros especiais ou qualquer ocasião em que você queira algo sofisticado sem esforço.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Morango com Hibisco Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Delicado, aromático e com cor linda, esse gin saborizado traz o adocicado do morango combinado ao floral marcante do hibisco. Vai super bem com tônica, água com gás ou limonada para criar um drink elegante e leve.</p>\n<p data-end=\"2663\" data-start=\"2329\">Perfeito para jantares, encontros especiais ou qualquer ocasião em que você queira algo sofisticado sem esforço.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16</em><em>%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-melancia-750ml-6-unidades",
+      "slug": "gin-melancia-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-melancia-750ml-5f60523d6333a8cc2c17654865379280-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-melancia-750ml-6-unidades_1.jpg",
+        "gin-melancia-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Melancia 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Melancia Mansão Maromba 750mLRefrescante, docinho e com o sabor clássico da melancia, esse gin é perfeito para quem procura um drink leve e fácil de beber. Combina muito bem com tônica, limão, hortelã ou até um toque de soda.Ideal para dias quentes, rolês na piscina, pré-festas ou aquele happy hour descontraído entre amigos.Teor alcoólico: 13%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Melancia Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Refrescante, docinho e com o sabor clássico da melancia, esse gin é perfeito para quem procura um drink leve e fácil de beber. Combina muito bem com tônica, limão, hortelã ou até um toque de soda.</p>\n<p data-end=\"539\" data-start=\"245\">Ideal para dias quentes, rolês na piscina, pré-festas ou aquele happy hour descontraído entre amigos.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 13%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "13%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-maca-verde-750ml-6-unidades",
+      "slug": "gin-maca-verde-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-maca-verde-750ml-72192f401764c7c02b17654864753456-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-maca-verde-750ml-6-unidades_1.jpg",
+        "gin-maca-verde-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Maça Verde 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Maça Verde Mansão Maromba 750mLCom aquele sabor fresco e levemente ácido da maçã verde, esse gin é ideal para quem gosta de drinks crocantes e super refrescantes. Combina com tônica, ginger ale ou limão espremido com gelo.Uma escolha excelente para baladas, celebrações ou para deixar o bar da sua casa ainda mais completo.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Maça Verde Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Com aquele sabor fresco e levemente ácido da maçã verde, esse gin é ideal para quem gosta de drinks crocantes e super refrescantes. Combina com tônica, ginger ale ou limão espremido com gelo.</p>\n<p data-end=\"2663\" data-start=\"2329\">Uma escolha excelente para baladas, celebrações ou para deixar o bar da sua casa ainda mais completo.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-limao-siciliano-cravo-e-canela-750ml-6-unidades",
+      "slug": "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/jet-ski-logo-marine-sport-260nw-2428035473_1024x.webp"
+      ],
+      "images_local": [
+        "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades_1.jpg",
+        "gin-limao-siciliano-cravo-e-canela-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Limão Siciliano Cravo e Canela 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Limão Siciliano Cravo e Canela Mansão Maromba 750mLUm sabor aromático, envolvente e surpreendente: o cítrico marcante do limão siciliano equilibrado pelo toque quente do cravo e da canela. Fica incrível com tônica, soda ou até água com gás bem gelada.Ideal para noites especiais, jantares, encontros e momentos em que você quer um drink mais aromático e cheio de personalidade.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Limão Siciliano Cravo e Canela Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">Um sabor aromático, envolvente e surpreendente: o cítrico marcante do limão siciliano equilibrado pelo toque quente do cravo e da canela. Fica incrível com tônica, soda ou até água com gás bem gelada.</p>\n<p data-end=\"2663\" data-start=\"2329\">Ideal para noites especiais, jantares, encontros e momentos em que você quer um drink mais aromático e cheio de personalidade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-laranja-com-maracuja-750ml-6-unidades",
+      "slug": "gin-laranja-com-maracuja-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-laranja-com-maracuja-750ml-7884a00eb7072dca5c17655475884124-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-laranja-com-maracuja-750ml-6-unidades_1.jpg",
+        "gin-laranja-com-maracuja-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Laranja com Maracujá 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Laranja com Maracujá Mansão Maromba 750mLO equilíbrio entre o cítrico da laranja e o toque ácido do maracujá cria um sabor vibrante e irresistível. Excelente para harmonizar com tônica, suco de laranja natural ou até um toque de pimenta rosa.Uma ótima escolha para festas animadas, feijoadas, churrascos e momentos em que você quer um drink cheio de sabor e personalidade.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Laranja com Maracujá Mansão Maromba 750mL</strong></p>\n<p data-end=\"2663\" data-start=\"2329\">O equilíbrio entre o cítrico da laranja e o toque ácido do maracujá cria um sabor vibrante e irresistível. Excelente para harmonizar com tônica, suco de laranja natural ou até um toque de pimenta rosa.</p>\n<p data-end=\"2663\" data-start=\"2329\">Uma ótima escolha para festas animadas, feijoadas, churrascos e momentos em que você quer um drink cheio de sabor e personalidade.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-blueberry-750ml-6-unidades",
+      "slug": "gin-blueberry-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-blueberry-750ml-40183748cf5c7ef6d217654865759898-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-blueberry-750ml-6-unidades_1.jpg",
+        "gin-blueberry-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Blueberry 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Blueberry Mansão Maromba 750mLCom sabor marcante e um perfume doce e levemente ácido, o Gin Blueberry é ideal para quem curte drinks mais frutados. Perfeito para misturar com tônica, ginger ale ou limonada, criando combinações equilibradas e refrescantes.Uma ótima pedida para encontros, churrascos e comemorações em casa. Um gin que traz charme e sabor sem ser intenso demais.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Blueberry Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">Com sabor marcante e um perfume doce e levemente ácido, o Gin Blueberry é ideal para quem curte drinks mais frutados. Perfeito para misturar com tônica, ginger ale ou limonada, criando combinações equilibradas e refrescantes.</p>\n<p data-end=\"539\" data-start=\"245\">Uma ótima pedida para encontros, churrascos e comemorações em casa. Um gin que traz charme e sabor sem ser intenso demais.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    },
+    {
+      "url": "https://bebidamansaomaromba.com/collections/gin-saborizados/products/gin-frutas-vermelhas-750ml-6-unidades",
+      "slug": "gin-frutas-vermelhas-750ml-6-unidades",
+      "images": [
+        "https://bebidamansaomaromba.com/cdn/shop/files/logo-59460031-1702327004-d85672d8490cfcdddfd25fff2c4cb1621702327004-480-0_105x@2x.webp",
+        "https://bebidamansaomaromba.com/cdn/shop/files/gin-saborizado-frutas-vermelhas-750ml-af35558b4451ae0ac417654865633559-1024-1024_1024x.webp"
+      ],
+      "images_local": [
+        "gin-frutas-vermelhas-750ml-6-unidades_1.jpg",
+        "gin-frutas-vermelhas-750ml-6-unidades_2.jpg"
+      ],
+      "title": "Gin Frutas Vermelhas 750mL (6 unidades)",
+      "price": "R$ 99,99",
+      "price_value": 99.99,
+      "installment": "MastercardVisaEloHypercardAmerican ExpressDiners ClubParcelas▾1xde R$ 99,99 sem juros2xde R$ 49,99  sem juros3xde R$ 35,324xde R$ 27,065xde R$ 21,936xde R$ 18,507xde R$ 16,038xde R$ 14,239xde R$ 12,8310xde R$ 11,6611xde R$ 10,7412xde R$ 9,98no pix10% de descontoPague com pix e economize R$ 9,99",
+      "description": "DescriçãoGin Frutas Vermelhas Mansão Maromba 750mLO blend de frutas vermelhas traz um sabor envolvente e aroma marcante, perfeito para quem ama drinks adocicados e refrescantes. Vai muito bem com tônica, soda ou até espumante para criar um coquetel leve e delicado.Ideal para aniversários, jantares românticos ou aquele momento em que você quer brindar com estilo.Teor alcoólico: 16%",
+      "description_html": "<div class=\"product-block-list__item product-block-list__item--description\">\n<div class=\"card\"><div class=\"card__header\">\n<h2 class=\"card__title heading h3\">Descrição</h2>\n</div><div class=\"card__section\">\n<div class=\"rte text--pull\">\n<p data-end=\"243\" data-start=\"214\"><strong data-end=\"243\" data-start=\"214\">Gin Frutas Vermelhas Mansão Maromba 750mL</strong></p>\n<p data-end=\"539\" data-start=\"245\">O blend de frutas vermelhas traz um sabor envolvente e aroma marcante, perfeito para quem ama drinks adocicados e refrescantes. Vai muito bem com tônica, soda ou até espumante para criar um coquetel leve e delicado.</p>\n<p data-end=\"539\" data-start=\"245\">Ideal para aniversários, jantares românticos ou aquele momento em que você quer brindar com estilo.</p>\n<p data-end=\"900\" data-start=\"877\"><em>Teor alcoólico: 16%</em></p>\n</div>\n</div></div>\n</div>",
+      "alcohol_content": "16%",
+      "related_products": [],
+      "collection": "gin-saborizados",
+      "collection_name": "Gin Saborizados"
+    }
+  ]
+}

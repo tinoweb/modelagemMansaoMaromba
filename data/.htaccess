@@ -1,0 +1,26 @@
+# Proteger a pasta data/
+# Bloquear acesso direto aos arquivos JSON
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Permitir acesso apenas via PHP (image.php)
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{REQUEST_URI} \.(json)$ [NC]
+    RewriteRule ^ - [F,L]
+</IfModule>
+
+# Bloquear listagem de diretório
+Options -Indexes
+
+# Bloquear acesso a arquivos JSON
+<FilesMatch "\.json$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Permitir acesso às imagens
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

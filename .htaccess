@@ -1,0 +1,14 @@
+# Configuração para Hostinger
+# Redireciona todas as requisições para a pasta public/
+
+RewriteEngine On
+
+# Se não for um arquivo ou diretório existente
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirecionar para public/
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Redirecionar a raiz para public/index.php
+RewriteRule ^$ public/index.php [L]
