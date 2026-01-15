@@ -35,7 +35,7 @@
 <body class="bg-brand-darker text-white font-sans">
     <!-- Barra de Anúncio -->
     <div class="bg-brand-green text-white text-center py-2 text-sm font-medium">
-        <span>🚚 Frete grátis para Artur Nogueira, SP e Região</span>
+        <span>🚚 Frete grátis para <span id="frete-cidade"><strong>sua região</strong></span> e Região</span>
     </div>
 
     <!-- Header -->
@@ -242,5 +242,6 @@
             saveCart(cart);
         }
     </script>
+    <script src="js/geolocation.js"></script>
 </body>
 </html>

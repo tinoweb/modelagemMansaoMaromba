@@ -75,7 +75,7 @@ $mainImage = 'image.php?file=' . $product['slug'] . '_2.jpg';
 <body class="bg-white text-gray-900">
     <!-- Barra de Frete Grátis -->
     <div class="bg-green-600 text-white text-center py-2 text-sm">
-        <span>📍 Frete grátis para <strong>Artur Nogueira, SP</strong> e Região</span>
+        <span>📍 Frete grátis para <span id="frete-cidade"><strong>sua região</strong></span> e Região</span>
     </div>
 
     <!-- Header Principal -->
@@ -424,5 +424,6 @@ $mainImage = 'image.php?file=' . $product['slug'] . '_2.jpg';
             setTimeout(() => toast.remove(), 3000);
         }
     </script>
+    <script src="js/geolocation.js"></script>
 </body>
 </html>

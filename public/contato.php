@@ -32,7 +32,7 @@ if (file_exists($dataFile)) {
 <body class="bg-white text-gray-900">
     <!-- Barra de Frete Grátis -->
     <div class="bg-green-600 text-white text-center py-2 text-sm">
-        <span>📍 Frete grátis para <strong>Artur Nogueira, SP</strong> e Região</span>
+        <span>📍 Frete grátis para <span id="frete-cidade"><strong>sua região</strong></span> e Região</span>
     </div>
 
     <!-- Header Principal -->
@@ -139,7 +139,7 @@ if (file_exists($dataFile)) {
                                     </div>
                                     <div>
                                         <h3 class="font-medium text-gray-900">E-mail</h3>
-                                        <p class="text-gray-600">bebidas@mansaomaromba.com.br</p>
+                                        <p class="text-gray-600">contato@tecnosolutions.com.br</p>
                                     </div>
                                 </div>
                                 <div class="flex items-start space-x-3">
@@ -150,7 +150,7 @@ if (file_exists($dataFile)) {
                                     </div>
                                     <div>
                                         <h3 class="font-medium text-gray-900">WhatsApp</h3>
-                                        <p class="text-gray-600">(19) 99999-9999</p>
+                                        <p class="text-gray-600">(11) 98764-3210</p>
                                     </div>
                                 </div>
                                 <div class="flex items-start space-x-3">
@@ -162,7 +162,7 @@ if (file_exists($dataFile)) {
                                     </div>
                                     <div>
                                         <h3 class="font-medium text-gray-900">Localização</h3>
-                                        <p class="text-gray-600">Artur Nogueira, SP</p>
+                                        <p class="text-gray-600">São Paulo – SP</p>
                                     </div>
                                 </div>
                             </div>
@@ -237,7 +237,7 @@ if (file_exists($dataFile)) {
                     <h4 class="font-semibold mb-4">CENTRAL DE ATENDIMENTO</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
                         <li>SAC (Serviço de Atendimento ao Consumidor)</li>
-                        <li>E-mail: bebidas@mansaomaromba.com.br</li>
+                        <li>E-mail: contato@tecnosolutions.com.br</li>
                     </ul>
                 </div>
 
@@ -269,5 +269,6 @@ if (file_exists($dataFile)) {
             this.reset();
         });
     </script>
+    <script src="js/geolocation.js"></script>
 </body>
 </html>
